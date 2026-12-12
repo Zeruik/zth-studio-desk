@@ -1,3 +1,11 @@
+# 5.1.0 · Studio Lab
+
+新增三维回放和对照实验、检测框实验台和多屏预检。将仿真、数据与界面串成可重复演示的项目。
+
+Review 3D motion, tune detection thresholds and compare display layouts in one offline workspace.
+
+[Release](https://github.com/Zeruik/zth-studio-desk/releases/tag/v5.1.0) · SHA256SUMS.txt
+
 # 5.0.1 维护记录与后续计划
 
 5.0.1 已发布：[Release](https://github.com/Zeruik/zth-studio-desk/releases/tag/v5.0.1)。发布标签提交：`14fc1e50cb9607c6bc151a2bdb7ae0118b83b740`。本文件是发布后的文档更新；精确构建输入请使用发布标签。

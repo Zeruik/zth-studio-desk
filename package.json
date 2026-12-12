@@ -1,6 +1,6 @@
 {
   "name": "zth-studio-desk",
-  "version": "5.0.1",
+  "version": "5.1.0",
   "private": true,
   "main": "desktop/main.cjs",
   "license": "SEE LICENSE",

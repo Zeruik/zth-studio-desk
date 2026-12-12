@@ -26,6 +26,21 @@ try{
  await test('Project handoff is an explicit private job; About contains the approved studio and creator attribution',async()=>{click('[data-view="overview"]');click('[data-action="export-handoff"]');await until(()=>calls.run.some(x=>x.task==='handoff')&&w.DeskApp.getState().view==='jobs');assert.equal(w.DeskApp.getState().view,'jobs');const handoff=calls.run.find(x=>x.task==='handoff');assert.equal(handoff.project.schema,2);assert.ok(handoff.project.workspace);await until(()=>!w.DeskApp.getState().jobs.some(j=>j.status==='running'));assert.ok(w.document.querySelector('[data-copy-job]'));click('[data-view="help"]');assert.ok($('#main').textContent.includes('理工阿白菌'));click('[data-action="language"]');assert.ok($('#main').textContent.includes('赋形造物工作室'));assert.ok($('#main').textContent.includes('向阳科创工作室旗下'));assert.ok($('#main').textContent.includes('明文'));});
  assert.deepEqual(a.errors,[]);
 }finally{a.dom.window.close();}
+
+await test('Sorting project adds four tasks once, keeps progress and preserves unrelated content',async()=>{
+ const f=await create();
+ try{
+  f.click('[data-new-kind="empty"]');await until(()=>!f.w.document.querySelector('dialog')&&!f.w.DeskApp.getState().dirty);
+  const before=f.w.DeskApp.getProject();f.click('[data-action="cell-add"]');
+  await until(()=>f.w.document.querySelectorAll('.cell-edit').length===4);
+  assert.equal(f.w.document.querySelector('[data-action="cell-add"]'),null);
+  f.click('.cell-edit');f.set('dialog [name=status]','done');f.submit();await f.w.DeskApp.save();
+  const after=f.w.DeskApp.getProject();assert.equal(after.operations.tasks.length,4);assert.equal(after.operations.tasks[0].status,'done');
+  assert.deepEqual(after.site,before.site);assert.deepEqual(after.workspace,before.workspace);
+  assert.ok([...f.records.values()].some(p=>p.operations.tasks[0]?.status==='done'));
+  assert.deepEqual(f.errors,[]);
+ }finally{f.dom.window.close();}
+});
 await test('Schema1 is read and migrated in memory without writing until explicit Save',async()=>{const legacy=C.newProject({demo:true});legacy.schema=1;legacy.producer='1.0.0';delete legacy.workspace;for(const t of legacy.operations.tasks)delete t.target;const original=JSON.stringify(legacy),b=await create(true,legacy);try{assert.equal(b.w.DeskApp.getProject().schema,2);await sleep(750);assert.equal(b.calls.save.length,0);assert.equal(JSON.stringify(b.records.get(legacy.id)),original);assert.equal(b.w.DeskApp.getState().dirty,false);await b.w.DeskApp.save();assert.equal(b.records.get(legacy.id).schema,2);assert.equal(b.records.get(legacy.id).operations.drafts[0].body,legacy.operations.drafts[0].body);}finally{b.dom.window.close();}});
 await test('Without native bridge no fake build is offered and browser edits remain guarded',async()=>{const b=await create(false);try{b.click('[data-new-kind="empty"]');await sleep(10);b.click('[data-view="site"]');assert.equal(b.$('[data-action="build"]').disabled,true);assert.equal(b.$('[data-action="copy-site"]').disabled,true);await assert.rejects(b.w.DeskApp.runJob('build',{}));const ev=new b.w.Event('beforeunload',{cancelable:true});b.w.dispatchEvent(ev);assert.equal(ev.defaultPrevented,true);assert.equal(b.w.document.querySelector('#site-preview'),null);}finally{b.dom.window.close();}});
 console.log(JSON.stringify({passed:true,checks:checks.length,boundary:'Renderer contract only; no network, real archives, native dialogs or Python execution.'}));

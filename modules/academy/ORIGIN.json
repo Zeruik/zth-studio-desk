@@ -1,6 +1,6 @@
 {
   "product": "ZTH Studio Academy",
-  "version": "14.0.0",
-  "htmlSha256": "c4b856a3fafa9a2fea309890ebd4a169a7eb44030d8375c1217f3ebe33fcac78",
+  "version": "14.1.0",
+  "htmlSha256": "d1ba9d57702c454e7de8b9ce4674b4b088f6974b84ac0b6c28469b05a31c08b2",
   "scope": "Content/UI module. Offline MCU compiler/USB/OTA runtime is in the separate Academy Windows distribution."
 }

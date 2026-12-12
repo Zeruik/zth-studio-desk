@@ -1,4 +1,18 @@
-# ZTH Studio Desk 5.0.1
+# ZTH Studio Desk 5.1.0
+
+## [5.1.0 · Studio Lab](https://github.com/Zeruik/zth-studio-desk/releases/tag/v5.1.0)
+
+新增三维回放和对照实验、检测框实验台和多屏预检。将仿真、数据与界面串成可重复演示的项目。
+
+Review 3D motion, tune detection thresholds and compare display layouts in one offline workspace.
+
+升级前请先导出备份。实验使用本地教学数据，不能代替实物验收。
+
+Back up your projects before upgrading. Teaching simulations do not certify hardware.
+
+**理工阿白菌 / TechABJ · 赋形造物工作室**
+
+---
 
 把学习、仿真、工程、设计、验收和工作室运营连成一个工作空间。
 

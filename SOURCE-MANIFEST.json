@@ -1,6 +1,6 @@
 {
   "product": "studio-desk",
-  "version": "5.0.1",
+  "version": "5.1.0",
   "files": [
     {
       "path": ".gitattributes",
@@ -74,13 +74,13 @@
     },
     {
       "path": "NEXT-RELEASE.md",
-      "size": 1736,
-      "sha256": "a7a8ddbf401af595eb26dcf48193f66d486a4b3b1f184b73ced9bbc63d46d42b"
+      "size": 2084,
+      "sha256": "4371b1193dd72e2a7cde27666166e7e13f489142a7d97e49abd3b5654d2ee121"
     },
     {
       "path": "README.md",
-      "size": 8845,
-      "sha256": "35dc0cc7a7b5a577f0307cef3fcd25461ecde90af2c0e2db3782f9949b4854e0"
+      "size": 9407,
+      "sha256": "9fc53b6f2f8f8dcea6b67270d89c7d9956145bc12c73dad513299e1ac44f1489"
     },
     {
       "path": "THIRD-PARTY.md",
@@ -89,8 +89,8 @@
     },
     {
       "path": "app.js",
-      "size": 82449,
-      "sha256": "09b74ad2c0535b3d4bccdb26500435e8c4642fa88b62ce66f84b3cf71cfa293e"
+      "size": 88478,
+      "sha256": "c3b24146a34b96ee5b0ae8a9ccf77f38a5590065e0bf3e32db24ba3cbf78e765"
     },
     {
       "path": "assets/fonts/NotoSansSC.ttf",
@@ -150,7 +150,7 @@
     {
       "path": "core.js",
       "size": 19239,
-      "sha256": "7a5652bd979008487acad7166338fda6b230de6e3d869b127602685fa51075c3"
+      "sha256": "9cafc161518ac49a564d447f7da3ab5cf36a24e4d6ea4a67d3968b8b96baaa91"
     },
     {
       "path": "cross-platform.cjs",
@@ -250,7 +250,7 @@
     {
       "path": "modules/academy/ORIGIN.json",
       "size": 264,
-      "sha256": "3d9634576038328c5a6cf8222f9be0b0e759faebae20140271f6a384caea5f07"
+      "sha256": "8d635204ef7f4d1bd2c7101dad07dd08e860d5bf18f84f44bc2982d776f58e47"
     },
     {
       "path": "modules/academy/PRIVACY-ZH.txt",
@@ -264,13 +264,13 @@
     },
     {
       "path": "modules/academy/academy.css",
-      "size": 162342,
-      "sha256": "a8b37bcff6f505254faa04b16b69fef7fcdb423a61f87f3aaffd9d1207360674"
+      "size": 164049,
+      "sha256": "076ed6d86f96e06df5f17a182c93bc81dce8fcbb85ccb4aec5fc7cd85a7a1f33"
     },
     {
       "path": "modules/academy/academy.js",
-      "size": 8728724,
-      "sha256": "73c100a4628b36027c02918e0c4524b23511a050aa128141bfc037dc4a5b4620"
+      "size": 8735149,
+      "sha256": "1336c3c36137444017bb53801902058d9e587f2e3a503212847bfdc3c3268257"
     },
     {
       "path": "modules/academy/file-key.cjs",
@@ -339,13 +339,13 @@
     },
     {
       "path": "modules/forge/dataset-tools.css",
-      "size": 1771,
-      "sha256": "4cb19f649681180dc4d38b3f1c2d7af3e08a07f24ac58b7a494ee38d5b4a74c0"
+      "size": 3259,
+      "sha256": "2f52a56ca4f9e601fd29881fad21d9f175a08160d86aea17d0f2a6958e59c51c"
     },
     {
       "path": "modules/forge/dataset-ui.js",
-      "size": 13437,
-      "sha256": "62913b5d802f5bccb7ab2568c580525d87a87e26ac1c1710ea761a85af2dc27d"
+      "size": 19972,
+      "sha256": "e3e5f0e645ec25cd4072945b841ff9ec28f113c8ebaee44e3105bcb190abec29"
     },
     {
       "path": "modules/forge/learning-paths.js",
@@ -459,13 +459,13 @@
     },
     {
       "path": "modules/robotics/style.css",
-      "size": 4500,
-      "sha256": "6c16d124304e9d3ee13f1d7d960fe8a0a6e428644aeeac3058b0e8577a285d60"
+      "size": 6207,
+      "sha256": "7fb433306861ef92fb71b098042b94bc25ba7e203d85d859014f66024a8ebcfe"
     },
     {
       "path": "modules/robotics/ui.js",
-      "size": 16096,
-      "sha256": "280faa3e0d29e15e5ec31ea6c5c08896515c1c96806b359b8b75e9db83806003"
+      "size": 21901,
+      "sha256": "443e6f03ed61946e0b1cc311820b5fa3a32775b57b48b514ce71be03c77681d3"
     },
     {
       "path": "modules/robotics/viewport.js",
@@ -495,7 +495,7 @@
     {
       "path": "modules/screen/core.js",
       "size": 31292,
-      "sha256": "c5ff2fe52dd120eb9cfd8c6eeaf74b1eda34d65665a97fb19ead4b5a1c6697ba"
+      "sha256": "401a31dc2ed0da62f9c88d208be77b828b9a463d068332e9ee5988fa1d1a5bb4"
     },
     {
       "path": "modules/screen/desk-theme.css",
@@ -534,18 +534,18 @@
     },
     {
       "path": "modules/screen/workflow-ui.css",
-      "size": 744,
-      "sha256": "83d660591e00cb66977140efd7a97667b7e065f24d7dc3f17199b550bb599daa"
+      "size": 2146,
+      "sha256": "978cc8964c00c08e476487c82887a1bf14a1f99c81f45df184a0bcc9a57bb0bb"
     },
     {
       "path": "modules/screen/workflow-ui.js",
-      "size": 5834,
-      "sha256": "7ed14335f45bf0c845e4e5303a230d2a4a75526e97f1e878b3c484eb7c0ec5a8"
+      "size": 10003,
+      "sha256": "fb4aeea722791e2911b6a35e143781a9ca94a52a41570ac43350d990e86656f9"
     },
     {
       "path": "package.json",
       "size": 154,
-      "sha256": "a5473466e14e3ed7248035039bdccf15fabaeee195d703595a74b33aee7f69cd"
+      "sha256": "f47f186063485aff5913dcdb8e930c075f09df129b3cc7e9b33d8a5db14f84dd"
     },
     {
       "path": "prepare-runtime.cjs",
@@ -555,12 +555,12 @@
     {
       "path": "product.json",
       "size": 890,
-      "sha256": "e46393ffd409ae66e7ec2f535cc5a100677d36b7b5fa0a874cd4e06113c680ab"
+      "sha256": "d6f9a12dd3d30de0232e161907471c5877b9a459dde093bcd9ed0e64319ae355"
     },
     {
       "path": "publish-release.cjs",
-      "size": 9767,
-      "sha256": "efd604c7264b4e3cb12f29a23b79b93968b0da78bd3adf0627176a3f98a556e5"
+      "size": 9559,
+      "sha256": "c3fd5367080d79748fcb6951ad9ebc1556b9fa12dcebeedf0214441efc39b8eb"
     },
     {
       "path": "python/github_pages.py",
@@ -659,8 +659,8 @@
     },
     {
       "path": "qa-ui.cjs",
-      "size": 15927,
-      "sha256": "9c5a49fe488b0eaaa66fc7e13c5244637ce60f55a6722feeec9d761cc27484c6"
+      "size": 16910,
+      "sha256": "8943d514d1041719d69a2ceb0393c289bc65d04995c735235f1abf13ba2ce028"
     },
     {
       "path": "qa/worker_test.py",
@@ -679,8 +679,8 @@
     },
     {
       "path": "studio-v3.css",
-      "size": 5181,
-      "sha256": "68fd559954d2859ca8e6ba897206f5bd22eb47ae633ca1e523ac275f0cb7a8d4"
+      "size": 7561,
+      "sha256": "1df8567fc0c1bb2a759dadfab9eab483b74c6e9fc3c52f0b751385597179cc1c"
     },
     {
       "path": "styles.css",
@@ -690,7 +690,7 @@
     {
       "path": "sync-academy.cjs",
       "size": 1952,
-      "sha256": "66dbaf39efcaf682799c9155905591bc5f25af010ef1a21ce22fdbec18e18442"
+      "sha256": "0162d33cfdff801bdf02b9d1e0291b453430bb60242d515072a65688b2ff8417"
     },
     {
       "path": "sync-integrations.cjs",
