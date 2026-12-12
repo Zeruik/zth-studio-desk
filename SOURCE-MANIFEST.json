@@ -295,7 +295,7 @@
     {
       "path": "modules/academy/store.cjs",
       "size": 6780,
-      "sha256": "b71691ddccfc23549ded579af004cf22af9b3d3704a207d2a4f3bb655aa07653"
+      "sha256": "f11555ecec7eb8a65c00dfae7468a0336a1cb0188c63d2131261a84839383f42"
     },
     {
       "path": "modules/bench.js",
@@ -594,8 +594,8 @@
     },
     {
       "path": "qa-core.cjs",
-      "size": 8620,
-      "sha256": "4554b983e4b9a90606b76d5ff208c3442a0eae0d79035d5983a3def8b4471383"
+      "size": 9089,
+      "sha256": "c4074c175e6b9649a2c02c8eb378fd444e60c0a6c10edf4d7994c30e725808ea"
     },
     {
       "path": "qa-installer.cjs",

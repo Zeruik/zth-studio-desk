@@ -19,3 +19,11 @@ for(const file of ['CON','nested/nul.txt','COM1.h','folder/trailing.','space ','
  require('node:assert/strict').throws(()=>require('./modules/screen/core.js').zip({[file]:'fixture'}),/Unsafe output path/);
 }
 console.log('PASS Embedded screen rejects Windows device names and invalid archive paths');
+check('Embedded Academy UI, origin and native writer agree on archive producer',()=>{
+ const fs=require('node:fs'),path=require('node:path');
+ const read=f=>fs.readFileSync(path.join(__dirname,'modules/academy',f),'utf8');
+ const {version}=JSON.parse(read('ORIGIN.json'));
+ assert.match(version,/^\d+\.\d+\.\d+$/);
+ assert.ok(read('academy.js').includes("PRODUCER='"+version+"'"));
+ assert.ok(read('store.cjs').includes("const producerVersion = '"+version+"';"));
+});
