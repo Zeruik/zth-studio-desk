@@ -27,3 +27,26 @@ check('Embedded Academy UI, origin and native writer agree on archive producer',
  assert.ok(read('academy.js').includes("PRODUCER='"+version+"'"));
  assert.ok(read('store.cjs').includes("const producerVersion = '"+version+"';"));
 });
+check('Vision cell: registration, background rejection, voting, bin and miss',()=>{
+ const R=require('./modules/robotics/core.js'),V=R.vision;
+ const fit=V.register(V.marks.slice(0,3));
+ assert.ok(fit.valid&&fit.error<1e-6);
+ assert.equal(V.register([[0,0],[120,120],[240,240]]),null);
+ assert.equal(V.register([[60,32],...V.marks.slice(1,3)]).valid,false);
+ const pixels=new Uint8ClampedArray(20*20*4);
+ assert.equal(V.segment(pixels,20,20,50),null);
+ for(let i=0;i<400;i++)pixels[i*4]=255;
+ const sample=V.segment(pixels,20,20,50);
+ assert.deepEqual(sample.center,[10,10]);
+ const training=['A','A','B'].map((label,i)=>({label,features:[1-i*.2,1]}));
+ assert.equal(V.classify(training,sample.features,3).votes,2);
+ assert.equal(V.classify(training,sample.features,2),null);
+ for(const [label,offset] of [['A',0],['B',0],['A',60]]){
+  const s=R.create('arm'),real=V.table([308,182]),est=fit.map([308,182]);
+  est[0]+=offset;
+  V.pickMission(s,real,est,label);
+  for(let i=0;i<100&&s.running;i++)R.step(s,.2);
+  assert.equal(s.status,offset?'grasp-missed':'complete');
+  if(!offset)assert.ok(Math.abs(s.object.x-(label==='A'?.31:.53))<.02);
+ }
+});

@@ -1,6 +1,6 @@
 {
   "product": "studio-desk",
-  "version": "5.1.0",
+  "version": "5.2.0",
   "files": [
     {
       "path": ".gitattributes",
@@ -74,13 +74,13 @@
     },
     {
       "path": "NEXT-RELEASE.md",
-      "size": 2084,
-      "sha256": "4371b1193dd72e2a7cde27666166e7e13f489142a7d97e49abd3b5654d2ee121"
+      "size": 2529,
+      "sha256": "5606229d8a42a6d0d76063c7a4c10729889c62af361ecd8f300c025daa57f3a3"
     },
     {
       "path": "README.md",
-      "size": 9407,
-      "sha256": "9fc53b6f2f8f8dcea6b67270d89c7d9956145bc12c73dad513299e1ac44f1489"
+      "size": 10066,
+      "sha256": "67931ae9d401d1757878dbfca6c24d0fade1faa55dcd371afb83f91daf696e5b"
     },
     {
       "path": "THIRD-PARTY.md",
@@ -89,8 +89,8 @@
     },
     {
       "path": "app.js",
-      "size": 88478,
-      "sha256": "c3b24146a34b96ee5b0ae8a9ccf77f38a5590065e0bf3e32db24ba3cbf78e765"
+      "size": 88553,
+      "sha256": "924af156b84488968c9e5257c11a817e979ad4f84a1eb3b7c82d31be3a3deffc"
     },
     {
       "path": "assets/fonts/NotoSansSC.ttf",
@@ -150,7 +150,7 @@
     {
       "path": "core.js",
       "size": 19239,
-      "sha256": "9cafc161518ac49a564d447f7da3ab5cf36a24e4d6ea4a67d3968b8b96baaa91"
+      "sha256": "a1eba8300fdf0a0998c425e48e5e622f2441f05f3a2440c2dff0a68d784f8010"
     },
     {
       "path": "cross-platform.cjs",
@@ -424,8 +424,8 @@
     },
     {
       "path": "modules/robotics/core.js",
-      "size": 8144,
-      "sha256": "82866f49118ba3fcfbf690f6e4fcda8307957ddb21782f122f1277aca871b51c"
+      "size": 10573,
+      "sha256": "89cca60edaf795dd51edf6b17ddef9b54372592b11c60fc81921b56a80014038"
     },
     {
       "path": "modules/robotics/courses.js",
@@ -459,18 +459,18 @@
     },
     {
       "path": "modules/robotics/style.css",
-      "size": 6207,
-      "sha256": "7fb433306861ef92fb71b098042b94bc25ba7e203d85d859014f66024a8ebcfe"
+      "size": 7703,
+      "sha256": "0f0f18cef54d8cca6e27f0c1fdcb46b4e0ea03fc3b10ee5370e851f9d05df900"
     },
     {
       "path": "modules/robotics/ui.js",
-      "size": 21901,
-      "sha256": "443e6f03ed61946e0b1cc311820b5fa3a32775b57b48b514ce71be03c77681d3"
+      "size": 30875,
+      "sha256": "f49f3eb0ddd41fec7998b94c38548e508dcc98497930daa115c2de329637e7a6"
     },
     {
       "path": "modules/robotics/viewport.js",
-      "size": 12403,
-      "sha256": "ce1e1288ef1f795dcc8b6096ac99b2ebac65515042230d424b0b6d72f263bf82"
+      "size": 12466,
+      "sha256": "d607cba34446d493ba4dbe9c23688bfd7f14d595cddba2fe3b9b2c1fce2c7ab4"
     },
     {
       "path": "modules/screen/LICENSE",
@@ -545,7 +545,7 @@
     {
       "path": "package.json",
       "size": 154,
-      "sha256": "f47f186063485aff5913dcdb8e930c075f09df129b3cc7e9b33d8a5db14f84dd"
+      "sha256": "89f7a9c6dea5abd72f1abd51352de77a0622ac2a003741aa17fd1fa04f87f5c5"
     },
     {
       "path": "prepare-runtime.cjs",
@@ -555,12 +555,12 @@
     {
       "path": "product.json",
       "size": 890,
-      "sha256": "d6f9a12dd3d30de0232e161907471c5877b9a459dde093bcd9ed0e64319ae355"
+      "sha256": "e80f2e91af87c53ec23513c6d7b4af08aabe8e8b4471fe0622e11a595d7a8457"
     },
     {
       "path": "publish-release.cjs",
-      "size": 9559,
-      "sha256": "c3fd5367080d79748fcb6951ad9ebc1556b9fa12dcebeedf0214441efc39b8eb"
+      "size": 9656,
+      "sha256": "7a2d1814ca22e33e887ac8cbcb4c3a84635846675ae496b08e9a53e9a5553bae"
     },
     {
       "path": "python/github_pages.py",
@@ -594,8 +594,8 @@
     },
     {
       "path": "qa-core.cjs",
-      "size": 9089,
-      "sha256": "c4074c175e6b9649a2c02c8eb378fd444e60c0a6c10edf4d7994c30e725808ea"
+      "size": 10238,
+      "sha256": "61f84065513e59fd1a3bb1feb9dbc9bee3c8b3078881990846bec7fc07d505d2"
     },
     {
       "path": "qa-installer.cjs",

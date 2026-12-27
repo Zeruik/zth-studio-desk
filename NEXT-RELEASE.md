@@ -1,3 +1,11 @@
+# 5.2.0 · Studio Lab
+
+总览 → 标定与视觉抓取。三点标定与第四点检验、像素分割、近邻训练、三维分拣与误差复盘。仅使用合成相机和教学仿真。
+
+Overview → Vision picking. Calibrate three points, validate a fourth, segment pixels, train k-NN and replay 3D sorting. Synthetic camera and simulation only.
+
+[Release](https://github.com/Zeruik/zth-studio-desk/releases/tag/v5.2.0) · SHA256SUMS.txt
+
 # 5.1.0 · Studio Lab
 
 新增三维回放和对照实验、检测框实验台和多屏预检。将仿真、数据与界面串成可重复演示的项目。

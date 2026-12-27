@@ -1,4 +1,18 @@
-# ZTH Studio Desk 5.1.0
+# ZTH Studio Desk 5.2.0
+
+## [5.2.0 · Studio Lab](https://github.com/Zeruik/zth-studio-desk/releases/tag/v5.2.0)
+
+总览 → 标定与视觉抓取。三点标定与第四点检验、像素分割、近邻训练、三维分拣与误差复盘。仅使用合成相机和教学仿真。
+
+Overview → Vision picking. Calibrate three points, validate a fourth, segment pixels, train k-NN and replay 3D sorting. Synthetic camera and simulation only.
+
+升级前请先导出备份。实验使用本地教学数据，不能代替实物验收。
+
+Back up your projects before upgrading. Teaching simulations do not certify hardware.
+
+**理工阿白菌 / TechABJ · 赋形造物工作室**
+
+---
 
 ## [5.1.0 · Studio Lab](https://github.com/Zeruik/zth-studio-desk/releases/tag/v5.1.0)
 
