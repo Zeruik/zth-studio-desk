@@ -1,4 +1,18 @@
-# ZTH Studio Desk 5.2.0
+# ZTH Studio Desk 5.3.0
+
+## [5.3.0 · Studio Lab](https://github.com/Zeruik/zth-studio-desk/releases/tag/v5.3.0)
+
+总览 → 视觉工作站与三维抓取。摄像头取景、离线 YOLOX、图像标注、眼在手上与眼在手外标定、三维抓取和设备屏幕。
+
+Capture, detect with YOLOX, label, solve wrist or fixed-camera calibration and simulate a pick. Includes 192 lessons and vision display design.
+
+升级前请先导出备份。实验使用本地教学数据，不能代替实物验收。
+
+Back up your projects before upgrading. Teaching simulations do not certify hardware.
+
+**理工阿白菌 / TechABJ · 赋形造物工作室**
+
+---
 
 ## [5.2.0 · Studio Lab](https://github.com/Zeruik/zth-studio-desk/releases/tag/v5.2.0)
 

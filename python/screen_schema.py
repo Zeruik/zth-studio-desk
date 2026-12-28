@@ -115,7 +115,7 @@ def validate_screen(raw):
             if n['max'] <= n['min']:
                 fail('SCREEN_RANGE')
             number(n.get('decimals'), 0, 4, True)
-            if n.get('binding') not in ('', 'temperature', 'battery', 'counter'):
+            if n.get('binding') not in ('', 'temperature', 'battery', 'counter', 'pickX', 'pickZ', 'confidence', 'residual', 'bin'):
                 fail('SCREEN_SIGNAL')
             target = string(n.get('target'), 80)
             if target and target not in page_ids:

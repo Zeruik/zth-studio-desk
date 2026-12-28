@@ -14,6 +14,6 @@ function audit(raw){const p=C.validate(raw),d=C.dimensions(p),issues=[],edges=[]
  const live=p.pages.flatMap(x=>x.nodes).filter(n=>!n.hidden&&n.binding),bindings=[...new Set(live.map(n=>n.binding))];
  return{format:'zth-screen-workflow-review',version:1,logical:d,pages,edges,issues,bindings,refreshMs:p.settings.refreshMs,scope:'Static geometry, link and binding checks; not compilation, physical touch or electrical acceptance.'};
 }
-function sample(values){const limits={temperature:[-100,200],battery:[0,100],counter:[0,1000000]},out={};if(!values||typeof values!=='object')throw Error('SAMPLE_INVALID');for(const [k,v]of Object.entries(values)){if(!limits[k]||typeof v!=='number'||!Number.isFinite(v)||v<limits[k][0]||v>limits[k][1])throw Error('SAMPLE_OUT_OF_RANGE');out[k]=v;}return out;}
+function sample(values){const limits={temperature:[-100,200],battery:[0,100],counter:[0,1000000],pickX:[0,900],pickZ:[-100,900],confidence:[-1,100],residual:[0,5],bin:[1,2]},out={};if(!values||typeof values!=='object')throw Error('SAMPLE_INVALID');for(const [k,v]of Object.entries(values)){if(!limits[k]||typeof v!=='number'||!Number.isFinite(v)||v<limits[k][0]||v>limits[k][1])throw Error('SAMPLE_OUT_OF_RANGE');out[k]=v;}return out;}
 return{migrate,audit,sample,lines};
 });

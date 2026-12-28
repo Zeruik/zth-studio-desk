@@ -1,3 +1,11 @@
+# 5.3.0 · Studio Lab
+
+总览 → 视觉工作站与三维抓取。摄像头取景、离线 YOLOX、图像标注、眼在手上与眼在手外标定、三维抓取和设备屏幕。
+
+Capture, detect with YOLOX, label, solve wrist or fixed-camera calibration and simulate a pick. Includes 192 lessons and vision display design.
+
+[Release](https://github.com/Zeruik/zth-studio-desk/releases/tag/v5.3.0) · SHA256SUMS.txt
+
 # 5.2.0 · Studio Lab
 
 总览 → 标定与视觉抓取。三点标定与第四点检验、像素分割、近邻训练、三维分拣与误差复盘。仅使用合成相机和教学仿真。
